@@ -12,6 +12,18 @@ $(user) ALL=(ALL) NOPASSWD:ALL
 
 `settings` -> `energy`
 
+- keyboard (caps to ctrl)
+
+`settings` -> `keyboard` -> `modification key`
+
+- keyboard (shortcut)
+
+http://bl6.jp/dev/mac/os-x-el-capitan-command-space-from-control-space/
+
+- change hostname
+
+http://qiita.com/HOKARI_Yutaka/items/8047e5ec763adcac2563
+
 ## Alfread
 
 ```
