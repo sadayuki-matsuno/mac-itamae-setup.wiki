@@ -16,7 +16,7 @@ $(user) ALL=(ALL) NOPASSWD:ALL
 
 `settings` -> `keyboard` -> `modification key`
 
-- keyboard (shortcut)
+- keyboard (en <-> ja switch shortcut)
 
 http://bl6.jp/dev/mac/os-x-el-capitan-command-space-from-control-space/
 
